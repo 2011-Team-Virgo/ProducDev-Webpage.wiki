@@ -1,3 +1,3 @@
-## # Firebase
+## Firebase
 Authentication
-https://firebase.google.com/docs/auth/web/google-signin?authuser=0
+* https://firebase.google.com/docs/auth/web/google-signin?authuser=0 
