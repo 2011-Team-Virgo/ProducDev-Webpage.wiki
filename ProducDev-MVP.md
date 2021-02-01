@@ -51,7 +51,9 @@
 * Learning curve of data visualization tools, like D3
 
 ## Proof of Concept:
-* A user can view their productivity metrics in the browser.
+* Extension set up
+* metrics being captured
+* data from web and ext connected to db
 
 ## Tech Stack:
 * JS
