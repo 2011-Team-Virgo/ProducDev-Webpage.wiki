@@ -54,6 +54,7 @@
 * Extension set up
 * metrics being captured
 * data from web and ext connected to db
+* user can view some info on web
 
 ## Tech Stack:
 * JS
