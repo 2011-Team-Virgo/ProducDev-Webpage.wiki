@@ -3,7 +3,7 @@
 *     "UID" : {
 *       "email" : "example@example.com",
 *       "name" : "Display Name",
-*       "relativePath" : {
+*       "absolutePath" : {
 *         "keystrokes" : {
 *           "02-01-2021" : 3000
 *         },
