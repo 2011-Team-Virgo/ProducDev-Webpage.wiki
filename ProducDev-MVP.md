@@ -62,7 +62,7 @@
 * Node
 * React/Redux
 * Material UI
-* D3
+* Recharts
 * Firebase
 
 
